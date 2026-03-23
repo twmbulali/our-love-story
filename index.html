@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xolani & Mmakhumo — 2 Years Together</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #c4a07a;
+    --rose-light: #ddc8a8;
+    --rose-dark: #8a6d4b;
+    --blush: #f5ece3;
+    --cream: #faf7f2;
+    --wine: #6b2d3e;
+    --wine-light: #8a3d52;
+    --charcoal: #2c2420;
+    --warm-gray: #7a706a;
+    --gold: #c4a265;
+    --gold-light: #e8d5a8;
+    --soft-pink: #e8d5cc;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Lora', serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--rose-light);
+    color: var(--wine);
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    background: linear-gradient(160deg, #faf7f2 0%, #f0e6d8 40%, #e8d5cc 100%);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 600px 400px at 20% 30%, rgba(196,162,101,0.08) 0%, transparent 70%),
+      radial-gradient(ellipse 500px 500px at 80% 70%, rgba(107,45,62,0.06) 0%, transparent 70%);
+  }
+
+  .hero-ornament {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid var(--rose-light);
+    border-radius: 50%;
+    opacity: 0.3;
+  }
+  .hero-ornament:nth-child(1) { top: -80px; right: -80px; animation: float 20s ease-in-out infinite; }
+  .hero-ornament:nth-child(2) { bottom: -100px; left: -100px; width: 400px; height: 400px; animation: float 25s ease-in-out infinite reverse; }
+  .hero-ornament:nth-child(3) { top: 50%; left: 50%; transform: translate(-50%, -50%); width: 500px; height: 500px; opacity: 0.12; }
+
+  @keyframes float {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    33% { transform: translate(15px, -20px) rotate(3deg); }
+    66% { transform: translate(-10px, 15px) rotate(-2deg); }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 1.5s ease-out;
+  }
+
+  .hero-pretext {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--warm-gray);
+    letter-spacing: 0.15em;
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 0.3s forwards;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    color: var(--charcoal);
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 0.5s forwards;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--wine);
+  }
+
+  .hero-ampersand {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(3rem, 8vw, 6rem);
+    color: var(--gold);
+    display: block;
+    margin: -0.2em 0;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 0.7s forwards;
+  }
+
+  .hero-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.3em;
+    color: var(--rose-dark);
+    margin-top: 2rem;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 0.9s forwards;
+  }
+
+  .hero-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 2rem auto;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 1.1s forwards;
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--warm-gray);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeInUp 1s ease-out 1.5s forwards;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .hero-scroll .arrow {
+    width: 1px;
+    height: 40px;
+    background: var(--gold);
+    position: relative;
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 1; transform: scaleY(1); }
+    50% { opacity: 0.4; transform: scaleY(0.6); }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ─── NAV ─── */
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1.2rem 3rem;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    background: rgba(250,247,242,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(196,160,122,0.15);
+    transform: translateY(-100%);
+    transition: transform 0.5s ease;
+  }
+
+  .nav.visible { transform: translateY(0); }
+
+  .nav a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--warm-gray);
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative;
+  }
+
+  .nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--gold);
+    transition: width 0.3s;
+  }
+
+  .nav a:hover { color: var(--wine); }
+  .nav a:hover::after { width: 100%; }
+
+  /* ─── SECTIONS ─── */
+  section {
+    padding: 6rem 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-align: center;
+    color: var(--charcoal);
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    color: var(--warm-gray);
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 3.5rem;
+  }
+
+  /* ─── TIMELINE ─── */
+  #timeline {
+    position: relative;
+  }
+
+  .timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--rose-light), var(--gold-light), var(--rose-light), transparent);
+  }
+
+  .timeline-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    position: relative;
+    padding-top: 2rem;
+  }
+
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 2rem;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .timeline-dot {
+    width: 14px;
+    height: 14px;
+    background: var(--cream);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    transition: all 0.3s;
+  }
+
+  .timeline-item:hover .timeline-dot {
+    background: var(--gold);
+    box-shadow: 0 0 20px rgba(196,162,101,0.3);
+  }
+
+  .timeline-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.15em;
+    color: var(--rose-dark);
+    text-align: right;
+  }
+
+  .timeline-content {
+    text-align: left;
+  }
+
+  .timeline-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+    color: var(--charcoal);
+    margin-bottom: 0.4rem;
+  }
+
+  .timeline-content p {
+    font-size: 0.95rem;
+    color: var(--warm-gray);
+    line-height: 1.7;
+  }
+
+  .timeline-item:nth-child(even) .timeline-date { text-align: left; order: 3; }
+  .timeline-item:nth-child(even) .timeline-content { text-align: right; order: 1; }
+  .timeline-item:nth-child(even) .timeline-dot { order: 2; }
+
+  /* ─── GALLERY ─── */
+  .gallery-wrapper {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--blush) 50%, var(--cream) 100%);
+    padding: 6rem 0;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .gallery-item {
+    position: relative;
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--soft-pink), var(--rose-light));
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.6s, transform 0.6s;
+  }
+
+  .gallery-item.visible {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .gallery-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 20px 60px rgba(44,36,32,0.15);
+    z-index: 5;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .gallery-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--rose-dark);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .gallery-placeholder svg {
+    width: 32px;
+    height: 32px;
+    stroke: var(--rose-dark);
+    opacity: 0.5;
+  }
+
+  .gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 2.5rem 0.8rem 0.8rem;
+    background: linear-gradient(transparent, rgba(44,36,32,0.75));
+    color: white;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+    transform: translateY(0);
+    transition: opacity 0.4s;
+  }
+
+  @media (max-width: 768px) {
+    .gallery-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .gallery-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* ─── LOVE LETTER ─── */
+  .letter-wrapper {
+    position: relative;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 4rem 3.5rem;
+    background: linear-gradient(145deg, #fffdf9 0%, #faf5ed 100%);
+    border: 1px solid rgba(196,162,101,0.2);
+    box-shadow:
+      0 2px 40px rgba(44,36,32,0.06),
+      inset 0 0 80px rgba(196,162,101,0.04);
+    border-radius: 2px;
+  }
+
+  .letter-wrapper::before,
+  .letter-wrapper::after {
+    content: '\201C';
+    font-family: 'Playfair Display', serif;
+    font-size: 8rem;
+    color: var(--gold-light);
+    position: absolute;
+    line-height: 1;
+    opacity: 0.4;
+  }
+  .letter-wrapper::before { top: 0.5rem; left: 1.5rem; }
+  .letter-wrapper::after { content: '\201D'; bottom: -1rem; right: 1.5rem; }
+
+  .letter-salutation {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--wine);
+    margin-bottom: 1.5rem;
+  }
+
+  .letter-body p {
+    font-family: 'Lora', serif;
+    font-size: 1.05rem;
+    line-height: 2;
+    color: var(--charcoal);
+    margin-bottom: 1.2rem;
+    text-indent: 1.5rem;
+  }
+
+  .letter-closing {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--wine);
+    text-align: right;
+    margin-top: 2rem;
+  }
+
+  .letter-name {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    color: var(--charcoal);
+    text-align: right;
+    margin-top: 0.3rem;
+  }
+
+  /* ─── COUNTDOWN ─── */
+  .countdown-wrapper {
+    background: linear-gradient(160deg, var(--charcoal) 0%, #3a2d28 50%, var(--wine) 150%);
+    padding: 6rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .countdown-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 400px 300px at 30% 40%, rgba(196,162,101,0.1) 0%, transparent 70%),
+      radial-gradient(ellipse 300px 300px at 70% 60%, rgba(107,45,62,0.15) 0%, transparent 70%);
+  }
+
+  .countdown-wrapper .section-label { color: var(--gold-light); }
+  .countdown-wrapper .section-title { color: var(--cream); }
+  .countdown-wrapper .section-subtitle { color: var(--rose-light); }
+
+  .countdown-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+  }
+
+  .countdown-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .countdown-number {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 6vw, 4.5rem);
+    font-weight: 400;
+    color: var(--cream);
+    line-height: 1;
+    min-width: 80px;
+    position: relative;
+  }
+
+  .countdown-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  .countdown-separator {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--gold);
+    opacity: 0.4;
+    align-self: flex-start;
+    margin-top: 0.5rem;
+  }
+
+  .countdown-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--rose-light);
+    margin-top: 2.5rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ─── DAYS TOGETHER ─── */
+  .days-together-wrapper {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--blush) 100%);
+    padding: 5rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .days-together-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 500px 400px at 50% 50%, rgba(196,162,101,0.06) 0%, transparent 70%);
+  }
+
+  .days-together-number {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(4rem, 10vw, 8rem);
+    color: var(--wine);
+    line-height: 1;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 0.3rem;
+  }
+
+  .days-together-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--rose-dark);
+    position: relative;
+    z-index: 2;
+    margin-bottom: 0.5rem;
+  }
+
+  .days-together-sub {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--warm-gray);
+    position: relative;
+    z-index: 2;
+    margin-top: 1rem;
+  }
+
+  .days-together-detail {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .days-together-detail .detail-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .detail-item .detail-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--charcoal);
+  }
+
+  .detail-item .detail-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--warm-gray);
+  }
+
+  /* ─── DINNER INVITE ─── */
+  .dinner-wrapper {
+    background: linear-gradient(160deg, #faf7f2 0%, #f5ece3 50%, #f0e6d8 100%);
+    padding: 5rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .dinner-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 400px 300px at 30% 30%, rgba(107,45,62,0.04) 0%, transparent 70%),
+      radial-gradient(ellipse 350px 350px at 70% 70%, rgba(196,162,101,0.06) 0%, transparent 70%);
+  }
+
+  .dinner-card {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 3.5rem 3rem;
+    background: linear-gradient(145deg, #fffdf9 0%, #faf5ed 100%);
+    border: 1px solid rgba(196,162,101,0.25);
+    box-shadow:
+      0 4px 50px rgba(44,36,32,0.07),
+      inset 0 0 60px rgba(196,162,101,0.04);
+    border-radius: 3px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .dinner-card::before,
+  .dinner-card::after {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border: 1px solid var(--gold-light);
+    opacity: 0.5;
+  }
+  .dinner-card::before { top: 12px; left: 12px; border-right: none; border-bottom: none; }
+  .dinner-card::after { bottom: 12px; right: 12px; border-left: none; border-top: none; }
+
+  .dinner-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    animation: wiggle 2s ease-in-out infinite;
+  }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(5deg); }
+    75% { transform: rotate(-5deg); }
+  }
+
+  .dinner-pretitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--warm-gray);
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+  }
+
+  .dinner-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    color: var(--wine);
+    margin-bottom: 1.5rem;
+  }
+
+  .dinner-divider {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    margin: 0 auto 1.5rem;
+  }
+
+  .dinner-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .dinner-detail-row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-family: 'Lora', serif;
+    font-size: 1.05rem;
+    color: var(--charcoal);
+  }
+
+  .dinner-detail-row .dinner-icon {
+    font-size: 1.2rem;
+    width: 28px;
+    text-align: center;
+  }
+
+  .dinner-note {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--rose-dark);
+    margin-top: 2rem;
+    line-height: 1.6;
+  }
+
+  .dinner-countdown {
+    margin-top: 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--warm-gray);
+  }
+
+  .dinner-countdown span {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--wine);
+    display: block;
+    margin-top: 0.3rem;
+    letter-spacing: 0;
+  }
+
+  /* ─── FOOTER ─── */
+  .footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: var(--charcoal);
+    color: var(--warm-gray);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.15em;
+  }
+
+  .footer-heart {
+    color: var(--wine-light);
+    display: inline-block;
+    animation: heartbeat 1.5s ease-in-out infinite;
+  }
+
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    15% { transform: scale(1.15); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.1); }
+  }
+
+  /* ─── EDIT HINT ─── */
+  .edit-hint {
+    background: rgba(196,162,101,0.08);
+    border: 1px dashed var(--rose-light);
+    border-radius: 4px;
+    padding: 0.6rem 1rem;
+    font-family: 'Lora', serif;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--warm-gray);
+    text-align: center;
+    margin: 1rem auto;
+    max-width: 400px;
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .timeline-container { gap: 2.5rem; }
+    .timeline-item {
+      grid-template-columns: auto 1fr;
+      gap: 1rem;
+    }
+    .timeline-date { text-align: left; font-size: 0.9rem; grid-column: 2; order: 1; }
+    .timeline-dot { order: 0; grid-row: span 2; align-self: start; margin-top: 0.3rem; }
+    .timeline-content { grid-column: 2; order: 2; text-align: left !important; }
+    .timeline-item:nth-child(even) .timeline-date { order: 1; text-align: left; }
+    .timeline-item:nth-child(even) .timeline-content { order: 2; text-align: left !important; }
+    .timeline-item:nth-child(even) .timeline-dot { order: 0; }
+    .timeline-line { left: 7px; }
+
+    .letter-wrapper { padding: 2.5rem 2rem; }
+    .nav { gap: 1.2rem; padding: 1rem 1.5rem; }
+    .nav a { font-size: 0.7rem; }
+    section { padding: 4rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="#timeline">Our Story</a>
+  <a href="#gallery">Memories</a>
+  <a href="#letter">Love Letter</a>
+  <a href="#dinner">Dinner Date</a>
+  <a href="#countdown">Countdown</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-ornament"></div>
+  <div class="hero-ornament"></div>
+  <div class="hero-ornament"></div>
+
+  <div class="hero-content">
+    <p class="hero-pretext">celebrating two beautiful years</p>
+    <h1>
+      Xolani
+      <span class="hero-ampersand">&</span>
+      <em>Mmakhumo</em>
+    </h1>
+    <div class="hero-divider"></div>
+    <p class="hero-date">March 23, 2024</p>
+  </div>
+
+  <a href="#timeline" class="hero-scroll">
+    <span>Our Story</span>
+    <span class="arrow"></span>
+  </a>
+</section>
+
+<!-- Timeline -->
+<section id="timeline">
+  <p class="section-label">Chapter by Chapter</p>
+  <h2 class="section-title">Our Story</h2>
+  <p class="section-subtitle">Every moment with you is my favourite</p>
+
+  <div class="edit-hint">✏️ Customize the milestones below with your own dates and memories</div>
+
+  <div class="timeline-container" style="position:relative">
+    <div class="timeline-line"></div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">March 23, 2024</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>The Night Everything Changed</h3>
+        <p>It started at Greenhouse — but you weren't feeling the venue (fair enough). So we switched it up and headed to La Parada for afterwork drinks, where we discovered we were both Wits alumni. The conversation flowed so naturally that we ended up at Opera nightclub, where I looked at you and said, "Let's figure out this life thing together." Somehow the night still wasn't over — we found ourselves at Andiccio, and you stayed over. Our first date, the night we made it official, and the beginning of forever — all wrapped into one unforgettable night.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">September 2024</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Sun City with the Family</h3>
+        <p>Not even six months in, and you convinced your mom to let me tag along to Sun City. We drove there in our own cars — you in yours, me in mine — but every moment there we were inseparable. With your little sister by our side, we created our own kind of fun and made memories that will stay with us forever. That trip showed me what life with you really looks like — full of joy, family, and adventure.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Late 2024</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Champagne & Celebrations</h3>
+        <p>At Sun City, you convinced me to try champagne — and I actually loved it. Then just before your birthday, you took me to a champagne tasting event and we had the best time. We went to MFEST with friends, which was one of those nights you never want to end. You were turning me into someone who appreciates the finer things, and I was loving every second of it.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2025</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Growing Together, Side by Side</h3>
+        <p>We started doing parkruns together because I knew how much you loved it. You taught me how to make actual decent meals — before you, I was surviving on takeaways, cereal, and eggs. We both landed new jobs we'd always dreamed of. We both bought cars. And thank you for supporting my gaming journey — you didn't just tolerate it, you embraced it, buying me gaming accessories and cheering me on. Not everyone gets that, and I never take it for granted. We pushed each other, challenged each other, and grew into better versions of ourselves — together. I love how career-driven and ambitious we both are, and how we overcame so many challenges and just kept falling deeper in love.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2025</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Cape Town — Our Trip of a Lifetime</h3>
+        <p>We explored every corner of Cape Town together. The Grand Life Beach party. Tasting seafood at the food joints right by the beach. Riding the wine tram. Driving through Chapman's Peak to Gordon's Bay with the most breathtaking views. That trip was everything — pure freedom, pure joy, pure us.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Everyday</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>The Little Things That Make Us, Us</h3>
+        <p>Binge-watching Bob's Burgers together. Me forcing you to watch my Moja Love and Uzalo shows (and you pretending to hate it). Parkrun mornings. Cooking together in the kitchen. It's the everyday moments with you that I treasure most — the ones nobody else sees, but we'll remember forever.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">March 2026</div>
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Two Years of Love</h3>
+        <p>Here we are — two years wiser, two years stronger, and more in love than the day it all started at Greenhouse. From champagne beginners to Cape Town explorers, from cereal dinners to home-cooked meals, from two separate cars to one shared life. Here's to forever, my love.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<div class="gallery-wrapper" id="gallery">
+  <section style="padding-top:0;padding-bottom:0">
+    <p class="section-label">Captured Moments</p>
+    <h2 class="section-title">Our Memories</h2>
+    <p class="section-subtitle">March 2025 — February 2026</p>
+  </section>
+
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="march_2025.JPG" alt="March 2025">
+      <div class="gallery-caption">March 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="april_2025.jpg" alt="April 2025">
+      <div class="gallery-caption">April 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="may_2025.jpg" alt="May 2025">
+      <div class="gallery-caption">May 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="june_2025.JPG" alt="June 2025">
+      <div class="gallery-caption">June 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="july_2025.JPG" alt="July 2025">
+      <div class="gallery-caption">July 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="september_2025.JPG" alt="September 2025">
+      <div class="gallery-caption">September 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="september_2025_pic.jpg" alt="September 2025">
+      <div class="gallery-caption">September 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="october_2025.JPG" alt="October 2025">
+      <div class="gallery-caption">October 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="november_2025.JPG" alt="November 2025">
+      <div class="gallery-caption">November 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="december_2025.JPG" alt="December 2025">
+      <div class="gallery-caption">December 2025</div>
+    </div>
+    <div class="gallery-item">
+      <img src="january_2026.JPG" alt="January 2026">
+      <div class="gallery-caption">January 2026</div>
+    </div>
+    <div class="gallery-item">
+      <img src="february_2026.jpg" alt="February 2026">
+      <div class="gallery-caption">February 2026</div>
+    </div>
+  </div>
+</div>
+
+<!-- Love Letter -->
+<section id="letter">
+  <p class="section-label">From My Heart</p>
+  <h2 class="section-title">A Letter to You</h2>
+  <p class="section-subtitle">Words I carry with me every day</p>
+
+  <div class="letter-wrapper">
+    <p class="letter-salutation">Dear Baby,</p>
+
+    <div class="letter-body">
+      <p>Two years ago, you weren't even feeling the venue at Greenhouse — and somehow that became the best night of my life. From La Parada drinks to discovering we both walked the same Wits corridors, to Opera where I told you, "Let's figure out this life thing together," everything about that night told me you were different.</p>
+
+      <p>You introduced me to champagne and I actually loved it. You dragged me to parkruns because you knew it would be good for me. You taught me how to cook real meals when all I knew was takeaways, cereal, and eggs. You showed me Cape Town through your eyes — Chapman's Peak, the wine tram, seafood by the beach, Gordon's Bay. You made me better in every way, and you didn't even have to try.</p>
+
+      <p>I love that we push each other. We both chased new careers and got them. We both bought cars. We watch Bob's Burgers together, and yes — I will keep making you watch Moja Love and Uzalo. That's non-negotiable. I love how ambitious and driven you are, and I love that we overcame every challenge by choosing each other, again and again.</p>
+
+      <p>I can't wait to marry you. I can't wait to give you our little Potatoes and build the family we always talk about — The Potatoes, officially. A whole household of us, doing life together, loving hard, laughing harder. You and me and our little Potatoes against the world.</p>
+
+      <p>Thank you for loving me the way you do — patiently, fiercely, and with a tenderness that makes my heart feel like it has finally found its home. Every day with you is my favourite day. Here's to two years of us — and to forever after that.</p>
+    </div>
+
+    <p class="letter-closing">With all my love, always,</p>
+    <p class="letter-name">Potato's Dad 🥔</p>
+  </div>
+</section>
+
+<!-- Days Together -->
+<div class="days-together-wrapper" id="days-together">
+  <p class="section-label">And Counting</p>
+  <div class="days-together-number" id="dt-days">--</div>
+  <p class="days-together-label">Days Together</p>
+  <div class="days-together-detail">
+    <div class="detail-item">
+      <span class="detail-num" id="dt-months">--</span>
+      <span class="detail-label">Months</span>
+    </div>
+    <div class="detail-item">
+      <span class="detail-num" id="dt-weeks">--</span>
+      <span class="detail-label">Weeks</span>
+    </div>
+    <div class="detail-item">
+      <span class="detail-num" id="dt-hours">--</span>
+      <span class="detail-label">Hours</span>
+    </div>
+  </div>
+  <p class="days-together-sub">since that night at Greenhouse — and every single one has been worth it</p>
+</div>
+
+<!-- Dinner Date -->
+<div class="dinner-wrapper" id="dinner">
+  <div class="dinner-card">
+    <div class="dinner-emoji">🦐</div>
+    <p class="dinner-pretitle">you're cordially invited to</p>
+    <h2 class="dinner-title">Our Anniversary Dinner</h2>
+    <div class="dinner-divider"></div>
+
+    <div class="dinner-details">
+      <div class="dinner-detail-row">
+        <span class="dinner-icon">📅</span>
+        <span>Thursday, 27 March 2026</span>
+      </div>
+      <div class="dinner-detail-row">
+        <span class="dinner-icon">🕖</span>
+        <span>7:00 PM</span>
+      </div>
+      <div class="dinner-detail-row">
+        <span class="dinner-icon">📍</span>
+        <span>The Prawnery, Rosebank</span>
+      </div>
+    </div>
+
+    <p class="dinner-note">Dress stunning. Wear that smile I love.<br>Baby's taking you out tonight — just you, me, and candlelight. 🥔✨</p>
+
+    <div class="dinner-countdown" id="dinnerCountdown">
+      <span id="dinner-cd-text">--</span>
+    </div>
+  </div>
+</div>
+
+<!-- Countdown -->
+<div class="countdown-wrapper" id="countdown">
+  <div style="max-width:900px;margin:0 auto;position:relative;z-index:2">
+    <p class="section-label">Until We Celebrate</p>
+    <h2 class="section-title">Counting the Moments</h2>
+    <p class="section-subtitle">Every second brings us closer</p>
+
+    <div class="edit-hint" style="border-color:rgba(232,213,168,0.3);color:var(--rose-light);background:rgba(255,255,255,0.05)">✏️ Change the anniversary date in the script below</div>
+
+    <div class="countdown-grid" id="countdownGrid">
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-days">--</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <span class="countdown-separator">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-hours">--</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <span class="countdown-separator">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-minutes">--</span>
+        <span class="countdown-label">Minutes</span>
+      </div>
+      <span class="countdown-separator">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-seconds">--</span>
+        <span class="countdown-label">Seconds</span>
+      </div>
+    </div>
+
+    <p class="countdown-message" id="countdownMessage">until our next anniversary</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  Made with <span class="footer-heart">♥</span> for Mmakhumo, the love of my life
+</footer>
+
+<script>
+  // ✏️ SET YOUR ANNIVERSARY DATE HERE (month is 0-indexed: 0 = Jan, 2 = March, etc.)
+  const ANNIVERSARY_MONTH = 2; // March
+  const ANNIVERSARY_DAY = 23;
+  const START_DATE = new Date(2024, ANNIVERSARY_MONTH, ANNIVERSARY_DAY); // March 23, 2024
+
+  // ── Days Together ──
+  function updateDaysTogether() {
+    const now = new Date();
+    const diff = now - START_DATE;
+    const totalDays = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const totalWeeks = Math.floor(totalDays / 7);
+    const totalMonths = (now.getFullYear() - START_DATE.getFullYear()) * 12 + (now.getMonth() - START_DATE.getMonth());
+    const totalHours = Math.floor(diff / (1000 * 60 * 60));
+
+    document.getElementById('dt-days').textContent = totalDays.toLocaleString();
+    document.getElementById('dt-months').textContent = totalMonths;
+    document.getElementById('dt-weeks').textContent = totalWeeks.toLocaleString();
+    document.getElementById('dt-hours').textContent = totalHours.toLocaleString();
+  }
+
+  setInterval(updateDaysTogether, 60000);
+  updateDaysTogether();
+
+  // ── Dinner Countdown ──
+  const DINNER_DATE = new Date(2026, 2, 27, 19, 0, 0); // March 27, 2026 at 7:00 PM
+
+  function updateDinnerCountdown() {
+    const now = new Date();
+    const diff = DINNER_DATE - now;
+    const el = document.getElementById('dinner-cd-text');
+    const wrapper = document.getElementById('dinnerCountdown');
+
+    if (diff <= 0) {
+      el.textContent = '🥂 Tonight is the night!';
+      wrapper.querySelector('.dinner-countdown') || null;
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+
+    if (days > 0) {
+      el.textContent = days + ' day' + (days > 1 ? 's' : '') + ', ' + hours + ' hour' + (hours !== 1 ? 's' : '') + ' to go';
+    } else if (hours > 0) {
+      el.textContent = hours + ' hour' + (hours !== 1 ? 's' : '') + ', ' + minutes + ' min to go';
+    } else {
+      el.textContent = minutes + ' minutes to go!';
+    }
+  }
+
+  setInterval(updateDinnerCountdown, 60000);
+  updateDinnerCountdown();
+
+  // ── Countdown ──
+  function getNextAnniversary() {
+    const now = new Date();
+    let year = now.getFullYear();
+    let anniversary = new Date(year, ANNIVERSARY_MONTH, ANNIVERSARY_DAY);
+
+    // If already passed this year, use next year
+    if (now > anniversary) {
+      anniversary = new Date(year + 1, ANNIVERSARY_MONTH, ANNIVERSARY_DAY);
+    }
+    return anniversary;
+  }
+
+  function updateCountdown() {
+    const now = new Date();
+    const target = getNextAnniversary();
+    const diff = target - now;
+
+    if (diff <= 0) {
+      document.getElementById('cd-days').textContent = '0';
+      document.getElementById('cd-hours').textContent = '0';
+      document.getElementById('cd-minutes').textContent = '0';
+      document.getElementById('cd-seconds').textContent = '0';
+      document.getElementById('countdownMessage').textContent = '🎉 Happy Anniversary, my love!';
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+    document.getElementById('cd-days').textContent = days;
+    document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+    document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+    document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+  }
+
+  setInterval(updateCountdown, 1000);
+  updateCountdown();
+
+  // ── Scroll-triggered nav ──
+  const nav = document.getElementById('nav');
+  const hero = document.getElementById('hero');
+
+  const heroObserver = new IntersectionObserver(([entry]) => {
+    nav.classList.toggle('visible', !entry.isIntersecting);
+  }, { threshold: 0.1 });
+  heroObserver.observe(hero);
+
+  // ── Scroll animations ──
+  const animItems = document.querySelectorAll('.timeline-item, .gallery-item');
+  const scrollObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 100);
+        scrollObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  animItems.forEach(item => scrollObserver.observe(item));
+</script>
+
+</body>
+</html>
